@@ -21,6 +21,7 @@ Hello! I am currently a Postdoctoral Research Fellow at the School of Computing 
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 One paper has been accepted by AAAI'27! Many thanks to my collaborators.
 - *2026.05*: &nbsp;🎉🎉 One paper has been accepted by KDD'26! Many thanks to my collaborators.
 - *2025.08*: &nbsp;🎉🎉 One paper has been accepted by NeurIPS'25! Many thanks to my collaborators.
 
@@ -37,18 +38,17 @@ Hello! I am currently a Postdoctoral Research Fellow at the School of Computing 
 - **Area Chair**
   - ICML 2027
   - ICLR 2027
-  - CIKM 2026
 - **SPC Member**
   - CIKM 2026
 - **Reviewer/PC Member**
   - AAAI 2023/2024/2025/2026
   - IJCAI 2026
-  - KDD 2024/2026
+  - KDD 2024/2026/2027
   - NeurIPS 2025/2026
   - ICML 2026
   - ICLR 2026
-  - ACM MM 2025/2026
-  - ACL ARR 2026
+  - ACM MM 2025/2026/2027
+  - ACL ARR 2026/2027
 - **Journal Reviewer**
   - IEEE Transactions on Neural Networks and Learning Systems (IEEE TNNLS)
   - IEEE Transactions on Multimedia (IEEE TMM)
